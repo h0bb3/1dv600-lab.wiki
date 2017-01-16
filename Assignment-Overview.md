@@ -29,5 +29,5 @@ outcomes in the course syllabus. Examples of learning goals/criteria include:
 Any assignment handed in after deadline will be downgraded with 25 percentage points.
 
 ## Submission and Presentation
-All text must be handed in PDF format. Send only the code placed in the folders “/src” (Java) or “/app” (Node.js), never build files.
+All text/diagrams must be handed in PDF format. Send only the code placed in the folders “/src” (Java) or “/app” (Node.js), never build files.
 All solutions to the assignments are to be handed in using Moodle. The last assignment, the project, will also be presented orally by you.
