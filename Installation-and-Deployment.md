@@ -6,9 +6,15 @@ The following applications are required for the assignment set in this class (be
 
 Follow the steps below to get started with the application in the assignments:
 1. Install VirtualBox and Vagrant from the pages listed above.
+
 2. Fork or download the code from this repository to your local machine (project folder).
+
 3. Open a terminal/command prompt/powershell and navigate to the project folder.
+
 4. Execute vagrant up​(this will take some time the first time since a Linux distribution is downloaded and installed).
+
 5. Open http://localhost:9090​ in any browser to see the client.
+
 6. In the terminal/command prompt/powershell, press ctrl­+c​ twice to stop the process.
+
 7. After doing changes in the code, execute vagrant reload ​(will be faster than initial start).
