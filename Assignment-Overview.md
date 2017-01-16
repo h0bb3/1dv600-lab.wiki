@@ -15,23 +15,22 @@ All assignments will be graded on a scale from A to F, where F is failed. You ar
 improve your work after handing it in via Moodle if you do so before the deadline. DOn’t
 forget to submit your final version. The grade is final, that is ­­ once it is set, you will not have
 any opportunities to improve it. We will open up two re­take opportunities where you can
-re­submit.
-We use the 0­4­assessment model​for specific learning goals.
-0. Nonexistent
-1. Unsatisfactory
-2. Sufficient
-3. Good
-4. Excellent.
-Learning goals/criteria is connected to a specific task and relates to one or more learning
-outcomes in the course syllabus. Examples of learning goals/criteria include:
-1. Knowledge and Understanding of a topic.
-2. Problem solving Capability
-3. Engineering capability
-4. Result, Analysis and Interpretation
-5. Written and Oral Presentation and Communication.
+re­submit.  
+We use the 0­4­assessment model​for specific learning goals.  
+0. Nonexistent  
+1. Unsatisfactory  
+2. Sufficient  
+3. Good  
+4. Excellent.  
+Learning goals/criteria is connected to a specific task and relates to one or more learning outcomes in the course syllabus. Examples of learning goals/criteria include:  
+1. Knowledge and Understanding of a topic.  
+2. Problem solving Capability  
+3. Engineering capability  
+4. Result, Analysis and Interpretation  
+5. Written and Oral Presentation and Communication.  
 
 Any assignment handed in after deadline will be downgraded with 25 percentage points.
 
 ## Submission and Presentation
-All text/diagrams must be handed in PDF format. Send only the code placed in the folders “/src” (Java) or “/app” (Node.js), never build files.
+All text/diagrams must be handed in PDF format. Send only the code placed in the folders “/src” (Java) or “/app” (Node.js), never build files.  
 All solutions to the assignments are to be handed in using Moodle. The last assignment, the project, will also be presented orally by you.
