@@ -6,6 +6,10 @@ Notice that all assignments are individual!
 
 More information about the web application is available under the sections “Application Stack” and “Installation and Deployment”.
 
+## Time Log
+Each assignment must be accompanied with a time log. This time log should contain the date, time and task to be performed. The reason for doing this is for you to get some experience in estimating your own time ­­ creating a time log is one of the best ways of doing this.
+
+
 ## Grading
 All assignments will be graded on a scale from A to F, where F is failed. You are allowed to
 improve your work after handing it in via Moodle if you do so before the deadline. DOn’t
