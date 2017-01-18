@@ -19,3 +19,5 @@ Follow the steps below to get started with the application in the assignments:
 1. In the terminal/command prompt/powershell, press ctrl­+c​ twice to stop the process.
 
 1. After doing changes in the code, execute vagrant reload ​(will be faster than initial start).
+
+Pro-Tip: Tearing down (ctrl+c) and restarting (vagrant reload) the virtual machine from scratch takes some time. It is possible to edit the vagrant script to avoid starting the server (Node/Java), then log in via ssh and start and stop the server "manually" i.e. without restarting the virtual machine.
