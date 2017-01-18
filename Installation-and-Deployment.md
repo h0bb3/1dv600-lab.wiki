@@ -8,7 +8,7 @@ Follow the steps below to get started with the application in the assignments:
 
 1. Install [VirtualBox](https://www.virtualbox.org/) 5.0.14 or greater. You do not need to start VirtualBox or create any virtual machines, this is handled by Vagrant.
 
-1. Install [Vagrant](http://vagrantup.com/)
+1. Install [Vagrant](http://vagrantup.com/) 1.8.1 or greater
 
 1. Fork or download the code from this repository to your local machine (project folder).
 
