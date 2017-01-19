@@ -37,6 +37,7 @@ This is the suggestion that I can give to all with the freeze issue on windows:
 If you never used vagrant or virtualbox before and are on a Intel CPU. First go into BIOS and activate virtualization.
 
 Then do the following:  
+
 1. Make sure you have VirtualBox 5.1.14 Installed.  
 
 1. Make sure you have Vagrant 1.9.1 Installed.  
