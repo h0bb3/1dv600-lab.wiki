@@ -16,7 +16,7 @@ Follow the steps below to get started with the application in the assignments:
 
 1. Execute vagrant up​ (this will take some time the first time since a Linux distribution is downloaded and installed).
 
-1. Open [localhost:9090​](http://localhost:9090​) in any browser to see the client.
+1. Open [localhost:9090](http://localhost:9090) [localhost:9090​](http://localhost:9090​) in any browser to see the client.
 
 1. In the terminal/command prompt/powershell, press ctrl­+c​ twice to stop the process.
 
