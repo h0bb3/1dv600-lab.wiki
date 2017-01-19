@@ -4,6 +4,7 @@ The following applications are required for the assignment set in this class (be
 * VirtualBox (https://www.virtualbox.org/) 5.0.14 or greater
 * Any text editor, for example Atom (https://atom.io/)
 
+## Step By Step  
 Follow the steps below to get started with the application in the assignments:
 
 1. Install [VirtualBox](https://www.virtualbox.org/) 5.0.14 or greater. You do not need to start VirtualBox or create any virtual machines, this is handled by Vagrant.
