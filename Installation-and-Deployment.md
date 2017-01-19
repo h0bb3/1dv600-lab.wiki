@@ -38,14 +38,23 @@ If you never used vagrant or virtualbox before and are on a Intel CPU. First go 
 
 Then do the following:  
 1. Make sure you have VirtualBox 5.1.14 Installed.  
+
 1. Make sure you have Vagrant 1.9.1 Installed.  
+
 1. Install Git Bash.  
+
 1. Right click on Git Bash and run as administrator.  
+
 1. Go to https://github.com/tobias-dv-lnu/1dv600-lab  
+
 1. Click Fork up to the right.  
+
 1. Click Clone or Download and copy the url.  
+
 1. Go to Git bash and type: git clone yourURL  
+
 1. Type: git checkout Node or git checkout java  
+
 1. Type: vagrant up  
 
 
