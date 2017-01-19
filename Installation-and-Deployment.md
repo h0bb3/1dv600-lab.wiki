@@ -10,7 +10,7 @@ Follow the steps below to get started with the application in the assignments:
 
 1. Install [Vagrant](http://vagrantup.com/) 1.8.1 or greater
 
-1. Fork or download the code from this repository to your local machine (project folder).
+1. Fork or download the code you want (java or node) from [this repository](https://github.com/tobias-dv-lnu/1dv600-lab/branches)to your local machine (project folder).
 
 1. Open a terminal/command prompt/powershell and navigate to the project folder.
 
