@@ -58,10 +58,12 @@ Then do the following:
 
 1. Type: vagrant up  
 
+If this does not work, then open virtualbox. In the left-side panel you should be able to see your box. Mark it and click run in the menu. You should then get an error message in a popup window. This error message is usually easier to Google and comes with better error codes.
+
 #### Request to recompile kernel on linux
 If anyone on linux has problems with virtualbox saying you should recompile the kernel, you don't have to. All that was needed was `sudo modprobe vboxdrv` to load the virtualbox support
 
-If this does not work, then open virtualbox. In the left-side panel you should be able to see your box. Mark it and click run in the menu. You should then get an error message in a popup window. This error message is usually easier to Google and comes with better error codes.
+
 
 ### Hints and Tips
 Knowing your tools is essential to be efficient and effective and Learning new things is common in software development. In this case the server setup may be new to you and it can be a good idea to spend some time looking into it. The java server use [gradle](https://gradle.org/) to build and deploy, Node use [npm](https://www.npmjs.com/). The server itself run Ubuntu linux and it could be a good idea to get some basic understanding on the linux shell.
