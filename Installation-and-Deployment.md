@@ -48,6 +48,8 @@ Then do the following:
 1. Type: git checkout Node or git checkout java  
 1. Type: vagrant up  
 
+
+
 If this does not work, then open virtualbox. In the left-side panel you should be able to see your box. Mark it and click run in the menu. You should then get an error message in a popup window. This error message is usually easier to Google and comes with better error codes.
 
 ### Hints and Tips
