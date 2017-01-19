@@ -26,7 +26,7 @@ Follow the steps below to get started with the application in the assignments:
 
 Firewalls can mess things up, make sure you allow access for localhost and port 9090. If you have trouble try turning off the firewall temporarily and try again. If it works then you know that you need to configure the firewall.
 
-Sometimes vagrant/virtual box fail to terminate the process properly and the server keeps on running. If you stop the server in the command line (ctrl+c), you should not be able to access the webpage (as there should be no server running). If this is the case you may need to terminate the process manually (for example using taskmanager or something similar)
+Sometimes vagrant/virtual box fail to terminate the process properly and the server keeps on running. If you stop the server in the command line (ctrl+c), you should not be able to access the webpage (as there should be no server running). If this is the case you may need to terminate the process manually (for example using taskmanager or something similar, or `vagrant destroy`)
 
 Knowing your tools is essential to be efficient and effective and Learning new things is common in software development. In this case the server setup may be new to you and it can be a good idea to spend some time looking into it. The java server use [gradle](https://gradle.org/) to build and deploy, Node use [npm](https://www.npmjs.com/). The server itself run Ubuntu linux and it could be a good idea to get some basic understanding on the linux shell.
 
