@@ -31,22 +31,22 @@ Firewalls can mess things up, make sure you allow access for localhost and port 
 
 Sometimes vagrant/virtual box fail to terminate the process properly and the server keeps on running. If you stop the server in the command line (ctrl+c), you should not be able to access the webpage (as there should be no server running). If this is the case you may need to terminate the process manually (for example using taskmanager or something similar, or `vagrant destroy`)
 
-### Freeze problem on windows, communication problem between vagrant and virtual box
+#### Freeze problem on windows, communication problem between vagrant and virtual box
 This is the suggestion that I can give to all with the freeze issue on windows:
 
 If you never used vagrant or virtualbox before and are on a Intel CPU. First go into BIOS and activate virtualization.
 
 Then do the following:
-1. Make sure you have VirtualBox 5.1.14 Installed.
-2. Make sure you have Vagrant 1.9.1 Installed.
-3. Install Git Bash.
-4. Right click on Git Bash and run as administrator.
-5. Go to https://github.com/tobias-dv-lnu/1dv600-lab
-6. Click Fork up to the right.
-7. Click Clone or Download and copy the url.
-8. Go to Git bash and type: git clone yourURL
-9. Type: git checkout Node or git checkout java
-10. Type: vagrant up
+1. Make sure you have VirtualBox 5.1.14 Installed.  
+2. Make sure you have Vagrant 1.9.1 Installed.  
+3. Install Git Bash.  
+4. Right click on Git Bash and run as administrator.  
+5. Go to https://github.com/tobias-dv-lnu/1dv600-lab  
+6. Click Fork up to the right.  
+7. Click Clone or Download and copy the url.  
+8. Go to Git bash and type: git clone yourURL  
+9. Type: git checkout Node or git checkout java  
+10. Type: vagrant up  
 
 If this does not work, then open virtualbox. In the left-side panel you should be able to see your box. Mark it and click run in the menu. You should then get an error message in a popup window. This error message is usually easier to Google and comes with better error codes.
 
