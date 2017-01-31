@@ -2,7 +2,7 @@ The following applications are required for the assignment set in this class (be
 
 * Vagrant (http://vagrantup.com/) 1.8.1 or greater
 * VirtualBox (https://www.virtualbox.org/) 5.0.14 or greater
-* Any text editor, for example Atom (https://atom.io/)
+* Any text editor, for example Atom (https://atom.io/) - we do not recommend that you use an IDE for the assignments. While an IDE has productivity enhancing features there is often a large overhead in setting up the IDE if you do not have the skills. In our case the server configuration is probably more complex than you are used to, second there are many lessons to be learnt from not using an IDE, thirdly we can not support tutoring in all possible IDEs and operating systems.
 
 ## Step By Step  
 Follow the steps below to get started with the application in the assignments:
