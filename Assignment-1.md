@@ -32,7 +32,7 @@ Convert the objects created in subtask a into an JSON object and show it in the 
 Choose two improvement strategies based on your reflections on subtask a and b. Describe what you have decided to improve and why. Implement your improvements in the next subtask.
 
 ### Subtask C ­­ Web
-In this subtask you are to answer the request in the web browser instead of printing it to the terminal. The subtask is done when you see the JSON object on screen. For inspiration, have a look at PingResource that you find in the same folder as the GetBooksResource. If you follow the API for the model (as seen in /api/books)​, you will be able to show the books in the list.
+In this subtask you are to answer the request in the web browser instead of printing it to the terminal. The subtask is done when you see the JSON object on screen. For inspiration, have a look at PingResource that you find in the same folder as the GetBooksResource. If you follow the [API for the model](https://htmlpreview.github.io/?https://github.com/tobias-dv-lnu/1dv600-lab/blob/master/api-specification/api-specification.html) (as seen in [GET api/books](https://htmlpreview.github.io/?https://github.com/tobias-dv-lnu/1dv600-lab/blob/master/api-specification/api-specification.html#books-get))​, you will be able to show the books in the list.
 
 ## Task 2 ­­ Vision
 Create a vision document for the system. This should be a document covering about half an
