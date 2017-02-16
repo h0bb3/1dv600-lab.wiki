@@ -27,7 +27,7 @@ Notice that this is a design task and therefore suitable design diagrams from UM
 Take the design you created in task 2 and implement it in the system. In addition to that, also implement “Delete Book” without first designing it. Describe your reflections on the two approaches in about 100 words.
 
 ## Include in the submission
-The following should be included in the submission that you hand in via Moodle:
+All text/diagrams must be handed in PDF format. The following should be included in the submission that you hand in via Moodle:
 * Suitable diagrams; use case, activity, robustness, sequence
 * Design with diagram and description
 * Implementation (/src​for Java and /app​for Node.js)
