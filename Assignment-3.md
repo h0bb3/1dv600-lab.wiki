@@ -19,7 +19,7 @@ Create the unit tests necessary to perform the test cases that you have develope
 Perform additional test on the API for the system by creating tests for all the resources that are available in the API specification. You will find some examples of how this is done in the file PingResourceTest​. All tests will be executed when you perform a vagrant reload​and if a test fails, the building will stop. Lastly, write down your reflections on testing APIs with about 100 words.
 
 ## Include in the submission
-The following should be included in the submission that you hand in via Moodle:
+All text/diagrams must be handed in PDF format. The following should be included in the submission that you hand in via Moodle:
 * Test plan
 * Test cases
 * Implementation (/src​for Java and /app​for Node.js)
