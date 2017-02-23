@@ -2,6 +2,8 @@
 
 In this assignment you are going further with your planning to the phases analysis, design and implementation. In this, you will find out the value of planning and also how successful you were at it in the first place. To perform the tasks in this assignment you will need use diagrams from UML, primarily use case and sequence diagrams.
 
+Do not forget to work with your time log, make estimations, track actual time, learn.
+
 Remember that all assignments are individual!
 
 ## Task 1 ­­ Analysis
