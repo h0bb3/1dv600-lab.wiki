@@ -2,6 +2,8 @@
 
 The focus of this assignment is to perform tests on the system in order to make sure the system is as reliable as possible and also doing the right thing. To do this properly it is important to find out what to test and also who’s responsibility it is to actually correct a problem that occurs.
 
+Do not forget to work with your time log, make estimations, track actual time, learn.
+
 Remember that all assignments are individual!
 
 ## Task 1 ­­ Test Plan
