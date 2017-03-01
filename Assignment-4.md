@@ -25,7 +25,7 @@ The 2nd and 3rd iteration should be executed in a similar way. The iterations sh
 each iteration and include the planning and the reflection part.
 
 ## Include in the submission
-The following should be included in the submission that you hand in via Moodle:
+All text/diagrams must be handed in PDF format. The following should be included in the submission that you hand in via Moodle:
 * Vision document
 * Project Plan
 * Iteration plan for iteration #1, #2 and #3
