@@ -22,6 +22,7 @@ Perform additional test on the API for the system by creating tests for all the 
 The following should be included in the submission that you hand in via Moodle:
 * Test plan
 * Test cases
-* Implementation (/src​for Java and /app​for Node.js)
+* Implementation (/src​ for Java and /app​for Node.js)
+* Test Code Implementation
 * Report with all personal reflections
 * Time log
