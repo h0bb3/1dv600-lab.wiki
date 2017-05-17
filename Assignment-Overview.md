@@ -11,18 +11,17 @@ Each assignment must be accompanied with a time log. This time log should contai
 
 
 ## Grading
-All assignments will be graded on a scale from A to F, where F is failed. You are allowed to
+All assignments will be graded on the below scale (0-4), where 0 and 1 are failed grades, and 2, 3, and 4 are passing grades. The combined grade (A-F) for the practical assignments is calculated as the weighted average where assignment 1, 2, and 3 its 0.2 and assignment 4 is 0.4. You are allowed to
 improve your work after handing it in via Moodle if you do so before the deadline. DOn’t
 forget to submit your final version. The grade is final, that is ­­ once it is set, you will not have
-any opportunities to improve it. We will open up two re­take opportunities where you can
-re­submit.  
+any opportunities to improve it. We will open up two re­take opportunities where you can re­submit.  
 We use the 0­-4 ­assessment model ​for specific learning goals:
 
-0: Nonexistent  
-1: Unsatisfactory  
-2: Sufficient  
-3: Good  
-4: Excellent.
+0: Nonexistent (fail)
+1: Unsatisfactory (fail)
+2: Sufficient  (pass)
+3: Good (pass)
+4: Excellent (pass)
   
 Learning goals/criteria is connected to a specific task and relates to one or more learning outcomes in the course syllabus. Examples of learning goals/criteria include:  
 1. Knowledge and Understanding of a topic.  
