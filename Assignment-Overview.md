@@ -16,7 +16,7 @@ improve your work after handing it in via Moodle if you do so before the deadlin
 forget to submit your final version. The grade is final, that is ­­ once it is set, you will not have
 any opportunities to improve it. We will open up two re­take opportunities where you can
 re­submit.  
-We use the 0­4­assessment model​for specific learning goals.  
+We use the 0­-4 ­assessment model ​for specific learning goals:
 0. Nonexistent  
 1. Unsatisfactory  
 2. Sufficient  
