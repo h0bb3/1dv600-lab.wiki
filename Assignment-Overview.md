@@ -18,9 +18,13 @@ any opportunities to improve it. We will open up two re­take opportunities wher
 We use the 0­-4 ­assessment model ​for specific learning goals:
 
 0: Nonexistent (fail)
+
 1: Unsatisfactory (fail)
+
 2: Sufficient  (pass)
+
 3: Good (pass)
+
 4: Excellent (pass)
   
 Learning goals/criteria is connected to a specific task and relates to one or more learning outcomes in the course syllabus. Examples of learning goals/criteria include:  
