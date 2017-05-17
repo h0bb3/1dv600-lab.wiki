@@ -21,7 +21,8 @@ We use the 0­4­assessment model​for specific learning goals.
 1. Unsatisfactory  
 2. Sufficient  
 3. Good  
-4. Excellent.  
+4. Excellent.
+  
 Learning goals/criteria is connected to a specific task and relates to one or more learning outcomes in the course syllabus. Examples of learning goals/criteria include:  
 1. Knowledge and Understanding of a topic.  
 2. Problem solving Capability  
