@@ -1,5 +1,5 @@
 The purpose of this course is to get an insight into the process of creating computer software. The course will consist of four assignments that will demand quite some effort from you. Each assignment will build on the previous. In this course the focus is on everything around the code in a software project, that is the iterative process itself, documentation and
-testing. As a bonus you will also learn how a modern web application works. You will be given a half­finished web application which is the foundation of a library system for books where you can add, modify and delete books. The web application consists of two modules, the first module is a finished front end that you can use to verify that everything
+testing. As a bonus you will also learn how a modern web application works. You will be given a half finished web application which is the foundation of a library system for books where you can add, modify and delete books. The web application consists of two modules, the first module is a finished front end that you can use to verify that everything
 works. The second module is only partially finished and it is your job to complete it during this course.
 
 Notice that all assignments are individual!
@@ -17,11 +17,12 @@ forget to submit your final version. The grade is final, that is ­­ once it is
 any opportunities to improve it. We will open up two re­take opportunities where you can
 re­submit.  
 We use the 0­-4 ­assessment model ​for specific learning goals:
-0. Nonexistent  
-1. Unsatisfactory  
-2. Sufficient  
-3. Good  
-4. Excellent.
+
+0: Nonexistent  
+1: Unsatisfactory  
+2: Sufficient  
+3: Good  
+4: Excellent.
   
 Learning goals/criteria is connected to a specific task and relates to one or more learning outcomes in the course syllabus. Examples of learning goals/criteria include:  
 1. Knowledge and Understanding of a topic.  
