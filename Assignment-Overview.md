@@ -15,7 +15,7 @@ All assignments will be graded on the below scale (0-4), where 0 and 1 are faile
 improve your work after handing it in via Moodle if you do so before the deadline. DOn’t
 forget to submit your final version. The grade is final, that is ­­ once it is set, you will not have
 any opportunities to improve it. We will open up two re­take opportunities where you can re­submit.  
-We use the 0­-4 ­assessment model ​for specific learning goals:
+Assignment grading scale:
 
 0: Nonexistent (fail)
 
