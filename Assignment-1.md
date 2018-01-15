@@ -4,6 +4,8 @@ The main purpose of this assignment is to bootstrap the project. A good personal
 vital in project and therefore you are going to do four smaller tasks and have the opportunity
 to reflect over you planning.
 
+In this assignment the practical (coding) parts work with code only, you should not work with xml, just hard coded lists of book objects.
+
 Remember that all assignments are individual!
 
 ## Task 1 ­­ Personal Planning
