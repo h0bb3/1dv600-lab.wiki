@@ -1,6 +1,6 @@
 The following applications are required for the assignment set in this class (be sure to have the latest versions installed​):
 
-* Vagrant (http://vagrantup.com/) 1.8.1 or greater
+* Vagrant (http://vagrantup.com/) 1.8.1 or greater (possibly 2.x will not work)
 * VirtualBox (https://www.virtualbox.org/) 5.0.14 or greater
 * Any text editor, for example Atom (https://atom.io/) - we do not recommend that you use an IDE for the assignments. While an IDE has productivity enhancing features there is often an overhead in setting up the IDE if you do not have the skills. In our case the server configuration is probably more complex than you are used to, second there are many lessons to be learnt from not using an IDE, thirdly we can not support tutoring in all possible IDEs and operating systems.
 
@@ -9,7 +9,7 @@ Follow the steps below to get started with the application in the assignments:
 
 1. Install [VirtualBox](https://www.virtualbox.org/) 5.0.14 or greater. You do not need to start VirtualBox or create any virtual machines, this is handled by Vagrant.
 
-1. Install [Vagrant](http://vagrantup.com/) 1.8.1 or greater
+1. Install [Vagrant](http://vagrantup.com/) 1.8.1 or greater (possibly 2.x will not work)
 
 1. Fork or download the code you want (java or node) from [this repository](https://github.com/tobias-dv-lnu/1dv600-lab/branches) to your local machine (project folder).
 
