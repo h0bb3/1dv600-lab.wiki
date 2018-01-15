@@ -29,7 +29,6 @@ Follow the steps below to get started with the application in the assignments:
 
 [Speed Up Development Workflow](https://youtu.be/mR4EBPBmJAY)
 
-Speed Up development Workflow
 
 ## Troubleshooting
 If you are on an Intel processor you may need to activate "virtualization" in the bios-setup.
@@ -38,7 +37,7 @@ Firewalls can mess things up, make sure you allow access for localhost and port 
 
 Sometimes vagrant/virtual box fail to terminate the process properly and the server keeps on running. If you stop the server in the command line (ctrl+c), you should not be able to access the webpage (as there should be no server running). If this is the case you may need to terminate the process manually (for example using taskmanager or something similar, or `vagrant destroy`)
 
-#### Freeze/Timeout problem on windows, communication problem between vagrant and virtual box
+### Freeze/Timeout problem on windows, communication problem between vagrant and virtual box
 This is the suggestion that I can give to all with the freeze issue on windows:
 
 If you never used vagrant or virtualbox before and are on a Intel CPU. First go into BIOS and activate virtualization.
@@ -67,12 +66,10 @@ Then do the following:
 
 If this does not work, then open virtualbox. In the left-side panel you should be able to see your box. Mark it and click run in the menu. You should then get an error message in a popup window. This error message is usually easier to Google and comes with better error codes.
 
-#### Request to recompile kernel on linux
+### Request to recompile kernel on linux
 If anyone on linux has problems with virtualbox saying you should recompile the kernel, you don't have to. All that was needed was `sudo modprobe vboxdrv` to load the virtualbox support
 
-
-
-### Hints and Tips
+## Hints and Tips
 Knowing your tools is essential to be efficient and effective and Learning new things is common in software development. In this case the server setup may be new to you and it can be a good idea to spend some time looking into it. The java server use [gradle](https://gradle.org/) to build and deploy, Node use [npm](https://www.npmjs.com/). The server itself run Ubuntu linux and it could be a good idea to get some basic understanding on the linux shell.
 
 Tearing down (ctrl+c) and restarting (vagrant reload) the virtual machine from scratch takes some time. It is possible to edit the vagrant script to avoid starting the server (Node/Java), then log in via ssh and start and stop the server "manually" i.e. without restarting the virtual machine.
