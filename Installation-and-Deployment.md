@@ -23,8 +23,15 @@ Follow the steps below to get started with the application in the assignments:
 
 1. After doing changes in the code, execute `vagrant reload` ​(will be faster than initial start).
 
+## Videos
 
-### Troubleshooting
+[Installation Steps](https://youtu.be/An8VJW1YlIY)
+
+[Speed Up Development Workflow](https://youtu.be/mR4EBPBmJAY)
+
+Speed Up development Workflow
+
+## Troubleshooting
 If you are on an Intel processor you may need to activate "virtualization" in the bios-setup.
 
 Firewalls can mess things up, make sure you allow access for localhost and port 9090. If you have trouble try turning off the firewall temporarily and try again. If it works then you know that you need to configure the firewall.
