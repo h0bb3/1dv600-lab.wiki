@@ -12,9 +12,9 @@ In analysis is focus is on what to do rather than how to implement it. In the su
 ### Subtask A ­­ Identifying Use Cases
 The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system. When documenting a use case, it is customary to specify initiation, pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram.
 
-For a chance on a higher grade do the same a second use case.
+- For a chance on a higher grade do the same a second use case.
 
-Also write down your own reflections on identifying use cases and documenting them in about 100 words.
+Write down your own reflections on identifying use cases and documenting them in about 100 words.
 
 ### Subtask B ­­ Robustness Diagrams - Optional, but required for higher grade
 A non­standardised, but yet highly valuable diagram, in UML is the robustness diagram in which in a way is a simplification of communication and collaboration diagrams. They are used to analyse the steps of a use case and validate the business logic for them, that the use cases are sufficiently robust to represent the usage requirements for the system. Create
@@ -23,7 +23,7 @@ robustness diagrams for the use cases you identified in subtask A. In your refle
 ### Subtask C ­­ Use Case Realization
 To specify more in detail what a use case is supposed to do, i.e. to realize it, it is common to use sequence diagrams. In the previous assignment you implemented the use case “List Books” and in this subtask you are to show a use case realization of that in the form of a sequence diagram, i.e. reverse engineer the code to a sequence diagram.
 
-For a chance on a higher grade do the same for the use case “Delete Book”.
+- For a chance on a higher grade do the same for the use case “Delete Book”.
 
 Again, write down your reflections on use case realizations in about 100 words.
 
