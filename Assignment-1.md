@@ -47,7 +47,7 @@ be about 100 words.
 ## Task 3 ­­ Project Plan
 Write a project plan for the project. This project plan should show the way to the complete
 and finished application, something that you should be able to follow. Write as much as
-possible in the project plan, add the milestones from the course overview, and update the
+possible in the project plan, use the material available on mymoodle (deadlines etc.), and update the
 document throughout the course when you know more in the later assignments.
 Again, as an addition, write down your reflections on creating a project plan. This reflection
 should be about 100 words.
