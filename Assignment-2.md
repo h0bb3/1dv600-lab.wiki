@@ -1,10 +1,10 @@
 # Analysis, Design and Implementation
 
-In this assignment you are going further with your planning to the phases analysis, design and implementation. In this, you will find out the value of planning and also how successful you were at it in the first place. To perform the tasks in this assignment you will need use diagrams from UML, primarily use case and sequence diagrams.
+In this assignment you are going further with your planning and also include disciplines such requirements, analysis, design. In this, you will find out the value of planning and also how successful you were at it in the first place. To perform the tasks in this assignment you will need use diagrams from UML, primarily use case and sequence diagrams.
 
 In this assignment some parts are optional (but required for higher grades) this pose a challenge for your planning and strategy; should you go for the higher grade from the start and risk not finishing (and how should you detect this in you plan), or should you solve the assignment iteratively (solve for the passing grade first and then go for higher), or do you have some other strategy? Reflect on your choice.
 
-Do not forget to work with your time log, make estimations, track actual time, learn.
+Do not forget to work with your time log: make estimations, track actual time, learn.
 
 Remember that all assignments are individual!
 
