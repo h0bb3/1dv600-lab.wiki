@@ -11,10 +11,12 @@ Remember that all assignments are individual!
 ## Task 1 ­­ Analysis
 In analysis is focus is on what to do rather than how to implement it. In the subtasks you will be using UML in different ways to perform an analysis on the library system that you began with in the previous assignment.
 
-### Subtask A ­­ Identifying Use Cases
-The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system. When documenting a use case, it is customary to specify initiation, pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram.
+To create diagrams you can for example use [yuml.me](https://yuml.me) (activity, class and use case diagrams) or [websequencediagrams.org](https://websequencediagrams.org)
 
-- For a chance on a higher grade do the same a second use case.
+### Subtask A ­­ Identifying Use Cases
+The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system. When documenting a use case, it is customary to specify initiation, pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
+
+- For a chance on a higher grade do the same a second use case, and add a Use Case diagram.
 
 Write down your own reflections on identifying use cases and documenting them in about 100 words.
 
