@@ -11,7 +11,7 @@ Remember that all assignments are individual!
 ## Task 1 ­­ Analysis
 In analysis is focus is on what to do rather than how to implement it. In the subtasks you will be using UML in different ways to perform an analysis on the library system that you began with in the previous assignment.
 
-To create diagrams you can for example use [yuml.me](https://yuml.me) (activity, class and use case diagrams) or [websequencediagrams.org](https://websequencediagrams.org)
+To create diagrams you can for example use [yuml.me](https://yuml.me) (activity, class and use case diagrams) or [websequencediagrams.com](https://websequencediagrams.com)
 
 ### Subtask A ­­ Identifying Use Cases
 The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system. When documenting a use case, it is customary to specify initiation, pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
@@ -39,7 +39,7 @@ Notice that this is a design task and therefore a UML sequence diagram ise to be
 Take the design you created in task 2 and implement it in the system. In addition to that, also implement “Delete Book” without first designing it. Describe your reflections on the two approaches in about 100 words.
 
 ## Include in the submission
-All text/diagrams must be handed in PDF format. The following should be included in the submission that you hand in via Moodle:
+All text/diagrams must be handed in PDF format, preferably as one document. The following should be included in the submission that you hand in via Moodle:
 * Suitable diagrams; use case, activity, (robustness), sequence
 * Design with diagram and description
 * Implementation (/src​for Java and /app​for Node.js)
