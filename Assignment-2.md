@@ -14,7 +14,11 @@ In analysis is focus is on what to do rather than how to implement it. In the su
 To create diagrams you can for example use [yuml.me](https://yuml.me) (activity, class and use case diagrams) or [websequencediagrams.com](https://websequencediagrams.com)
 
 ### Subtask A ­­ Identifying Use Cases
-The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system. When documenting a use case, it is customary to specify initiation, pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
+The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system.
+
+Find and List the Use Cases in the application. Create a Use Case diagram.
+
+When documenting a use case, it is customary to specify initiation, pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
 
 - For a chance on a higher grade do the same a second use case, and add a Use Case diagram.
 
@@ -25,7 +29,7 @@ A non­standardised, but yet highly valuable diagram, in UML is the robustness d
 robustness diagrams for the use cases you identified in subtask A. In your reflection document you write down about 100 words on your experience using robustness diagrams.
 
 ### Subtask C ­­ Use Case Realization
-To specify more in detail what a use case is supposed to do, i.e. to realize it, it is common to use sequence diagrams. In the previous assignment you implemented the use case “List Books” and in this subtask you are to show a use case realization of that in the form of a sequence diagram, i.e. reverse engineer the code to a sequence diagram.
+To specify more in detail what a use case is supposed to do, i.e. to realize it, it is common to use sequence diagrams. In Assignment 1 you implemented the use case “List Books” and in this sub task you are to show a use case realization of that in the form of a sequence diagram, i.e. reverse engineer the code to a sequence diagram.
 
 - For a chance on a higher grade do the same for the use case “Delete Book”.
 
@@ -33,7 +37,7 @@ Again, write down your reflections on use case realizations in about 100 words.
 
 ## Task 2 ­­ Design
 In this task you are to design the logic to fetch books in XML format (a suitable XML file is supplied). Files _app/dao/LibraryDAO.js_ and _lnu/dao/booksDAO.java_ respectively give a starting point. After reading the XML file it should be converted into objects in the running system and lastly translated into JSON for the web browser.
-Notice that this is a design task and therefore a UML sequence diagram ise to be used to describe your solution (i.e. not code). You need to identify objects used in this and what messages they are sending, and when. As with the previous tasks, we also like you to write down your reflections in about 100 words.
+Notice that this is a design task and therefore a UML sequence diagram is to be used to describe your solution (i.e. not code). You need to identify objects used in this and what messages they are sending, and when. As with the previous tasks, we also like you to write down your reflections in about 100 words.
 
 ## Task 3 ­­ Implementation
 Take the design you created in task 2 and implement it in the system. In addition to that, also implement “Delete Book” without first designing it. Describe your reflections on the two approaches in about 100 words.
