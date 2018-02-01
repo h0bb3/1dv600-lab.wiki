@@ -16,7 +16,9 @@ To create diagrams you can for example use [yuml.me](https://yuml.me) (activity,
 ### Subtask A ­­ Identifying Use Cases
 The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system.
 
-Find and List the Use Cases in the application. Create a Use Case diagram.
+Find and list all the Use Cases in the application. Create a Use Case diagram. You previously have already worked with the "List Books" use case. The following image shows this as a use case diagram and can be a starting point for your own diagram.
+
+![Use Case Starting Point](http://yuml.me/15e4c06a.png)
 
 When documenting a use case, it is customary to specify initiation (trigger), pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
 
