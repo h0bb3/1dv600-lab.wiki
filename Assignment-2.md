@@ -18,7 +18,7 @@ The UML way of documenting requirements is through use cases and in this first t
 
 Find and List the Use Cases in the application. Create a Use Case diagram.
 
-When documenting a use case, it is customary to specify initiation, pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
+When documenting a use case, it is customary to specify initiation (trigger), pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
 
 - For a chance on a higher grade do the same a second use case, and add a Use Case diagram.
 
