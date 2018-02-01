@@ -39,7 +39,7 @@ To specify more in detail what a use case is supposed to do, i.e. to realize it,
 Again, write down your reflections on use case realizations in about 100 words.
 
 ## Task 2 ­­ Design
-In this task you are to design the logic to fetch books in XML format (a suitable XML file is supplied). Files _app/dao/LibraryDAO.js_ and _lnu/dao/booksDAO.java_ respectively give a starting point. After reading the XML file it should be converted into objects in the running system and lastly translated into JSON for the web browser.
+In this task you are to design the logic to list the books based on the XML format (a suitable XML file is supplied). Files _app/dao/LibraryDAO.js_ and _lnu/dao/booksDAO.java_ respectively give a starting point. After reading the XML file it should be converted into objects (that you created in Assignment 1) in the running system and lastly translated into JSON for the web browser (also achieved in Assignment 1).
 Notice that this is a design task and therefore a UML sequence diagram is to be used to describe your solution (i.e. not code). You need to identify objects used in this and what messages they are sending, and when. As with the previous tasks, we also like you to write down your reflections in about 100 words.
 
 ## Task 3 ­­ Implementation
