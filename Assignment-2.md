@@ -22,7 +22,7 @@ Find and list all the Use Cases in the application. Create a Use Case diagram. Y
 
 When documenting a use case, it is customary to specify initiation (trigger), pre and post conditions, the primary flow as well as some additional ones. Do this for one of your use cases and describe the flows using an activity diagram. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
 
-- For a chance on a higher grade do the same a second use case, and add a Use Case diagram.
+- For a chance on a higher grade do the same a second use case: Write the use case text/steps and create an activity diagram corresponding to these steps.
 
 Write down your own reflections on identifying use cases and documenting them in about 100 words.
 
