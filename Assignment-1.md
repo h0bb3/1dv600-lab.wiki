@@ -53,7 +53,7 @@ Again, as an addition, write down your reflections on creating a project plan. T
 should be about 100 words.
 
 ## Include in the submission
-The following should be included in the submission that you hand in via Moodle:
+The following should be included in the submission that you hand in via Moodle. All documents should be in pdf-format.
 
 * Vision document
 * Project Plan
