@@ -1,3 +1,5 @@
+NOTE: Going to be changed in 2018...
+
 # Testing
 
 The focus of this assignment is to perform tests on the system in order to make sure the system is as reliable as possible and also doing the right thing. To do this properly it is important to find out what to test and also who’s responsibility it is to actually correct a problem that occurs.
@@ -15,7 +17,7 @@ treatment. Identify objectives, objects and create a work breakdown structure us
 Take the two use cases that you identified in assignment 2 and create test cases for them. Describe what it is you are going to test, how you are going to do it and what outcome you expect from different tests. In addition, write down your reflections with about 100 words.
 
 ## Task 3 ­­ Unit tests
-Create the unit tests necessary to perform the test cases that you have developed in task 2. You will find some examples of how this is done in the file PingTest​ in the system. All tests will be executed when you perform a vagrant reload​and if a test fails, the building will stop. Also, write down your reflections on unit tests with about 100 words.
+Create the unit tests necessary to perform the test cases that you have developed in task 2. You will find some examples of how this is done in the file PingTest in the system. All tests will be executed when you perform a vagrant reload​and if a test fails, the building will stop. Also, write down your reflections on unit tests with about 100 words.
 
 ## Task 4 ­­ API tests
 Perform additional test on the API for the system by creating tests for all the resources that are available in the API specification. You will find some examples of how this is done in the file PingResourceTest​. All tests will be executed when you perform a vagrant reload​and if a test fails, the building will stop. Lastly, write down your reflections on testing APIs with about 100 words.
