@@ -16,13 +16,14 @@ To create diagrams you can for example use [yuml.me](https://yuml.me) (activity,
 ### Subtask A ­­ Identifying Use Cases
 The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system.
 
-Find and list all the Use Cases in the application. Create a Use Case diagram. You previously have already worked with the "List Books" use case. The following image shows this as a use case diagram and can be a starting point for your own diagram.
+- Find and list all the Use Cases in the application.
+- Create a Use Case diagram. You previously have already worked with the "List Books" use case. The following image shows this as a use case diagram and can be a starting point for your own diagram.
 
 ![Use Case Starting Point](http://yuml.me/15e4c06a.png)
 
-When documenting a use case, it is customary to specify initiation (trigger), pre and post conditions, the primary flow as well as some additional ones. Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
 
-- Specify one of your use cases in detail (i.e. in text form). Also describe the flows using an activity diagram. 
+- Specify one of your use cases in detail (i.e. in text form). When documenting a use case in detail, it is customary to specify initiation (trigger), pre and post conditions, the primary flow (main scenario) as well as some additional ones (secondary scenarios). Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
+- Describe the flows (scenarios) of the use case in an activity diagram. 
 - For a chance on a higher grade do the same a second use case: Write the use case text/steps and create an activity diagram corresponding to these steps.
 
 Write down your own reflections on identifying use cases and documenting them in about 100 words.
