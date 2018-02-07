@@ -59,13 +59,17 @@ class MathHelper {
 ```
 ```
 //test code (in a test file)
-void shouldReturnTrueIfEven() {
-    //create an instance of the test object the System Under Test (sut)
-    MathHelper sut = new MathHelper();
-    int input = 4; //the test input data an even number
-    bool expected = true; //the expected return value
-    bool actual = sut.isEven(input);
-    AssertEquals(expected, actual); //note could use AssertTrue
+
+class MathHelperTests { 
+...
+   void shouldReturnTrueIfEven() {
+       //create an instance of the test object the System Under Test (sut)
+       MathHelper sut = new MathHelper();
+       int input = 4; //the test input data an even number
+       bool expected = true; //the expected return value
+       bool actual = sut.isEven(input);
+       AssertEquals(expected, actual); //note could use AssertTrue
+   }
 }
 ```
 Note: All tests will be executed when you perform a vagrant reload and if a test fails, the build will stop, therefore take a look at the SSH video posted on course web. 
