@@ -74,13 +74,21 @@ To be approved you need two succeeding automated unit tests. that are testing so
 Include your automated unit-test-cases in the test-plan document under its own heading. Make the code readable (perhaps best with screenshots from your editor).
 For a higher grade, you need to submit more unit tests covering your system. These tests should make sense.
 
+***
+
 ## Task 4 ­­ Automated API tests
-Perform additional test on the API for the system by creating tests for all the resources that are available in the API specification. You will find some examples of how this is done in the file PingResourceTest. All tests will be executed when you perform a vagrant reload and if a test fails, the building will stop. Lastly, write down your reflections on testing APIs with about 100 words.
+Perform an additional test on the system-API by creating tests for one of the resources that are available in the API specification. You should use the unit test framework as you used in the previous task to implement this. You will find some examples of how this is done in the file PingResourceTest. 
+
+To be approved you need to write at least two automated unit tests that test one of the resources you have previously written. These should succeed and make sense. For higher grade write more tests so that it gives a complete picture of what part of your API is implemented and not. Note that it is ok to have some parts of the system that are not yet working. 
+
+You should include screenshots of the test-code and the test results.
+
+***
 
 ## Include in the submission
 All text/diagrams must be handed in a single PDF file. The following should be included in the submission that you hand in via Moodle:
 * Test plan
 * Manual Test cases
 * Automated unit tests code screenshots, test result screenshots.
-* Report with all personal reflections
-* Time log
+* Automated API unit tests code screenshots, test result screenshots.
+* A short reflection (100 words)
