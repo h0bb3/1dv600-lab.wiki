@@ -48,7 +48,7 @@ Decide on one method(function) in your system with preferably simple input and o
 There is a lot of information on how to write unit-tests. For code example look at the PingTest.
 
 I prefer the following format for your tests (pseudo code):
-
+```
 //system code (in some system file)
 class MathHelper {
 ...
@@ -56,7 +56,8 @@ class MathHelper {
       ...
    }
 }
-
+```
+```
 //test code (in a test file)
 void shouldReturnTrueIfEven() {
     //create an instance of the test object the System Under Test (sut)
@@ -66,7 +67,7 @@ void shouldReturnTrueIfEven() {
     bool actual = sut.isEven(input);
     AssertEquals(expected, actual); //note could use AssertTrue
 }
-
+```
 Note: All tests will be executed when you perform a vagrant reload and if a test fails, the build will stop, therefore take a look at the SSH video posted on course web. 
 
 To be approved you need two succeeding automated unit tests. that are testing something in your system and that the test makes sense (try breaking the system, your test should detect this). To be approved you also need one failing automated unit test that is testing the unfinished method you added for this exercise. You should take a screenshot of the test-result and include that in your report.
