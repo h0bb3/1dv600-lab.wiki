@@ -29,8 +29,7 @@ The UML way of documenting requirements is through use cases and in this first t
 Write down your own reflections on identifying use cases and documenting them in about 100 words.
 
 ### Subtask B ­­ Robustness Diagrams - Optional, but required for higher grade
-A non­standardised, but yet highly valuable diagram, in UML is the robustness diagram in which in a way is a simplification of communication and collaboration diagrams. They are used to analyse the steps of a use case and validate the business logic for them, that the use cases are sufficiently robust to represent the usage requirements for the system. Create
-robustness diagrams for the use cases you identified in subtask A. In your reflection document you write down about 100 words on your experience using robustness diagrams.
+A non­standardised, but yet highly valuable diagram, in UML is the robustness diagram in which in a way is a simplification of communication and collaboration diagrams. They are used to analyse the steps of a use case and validate the business logic for them. Create one robustness diagram for the use cases you detailed in subtask A. In your reflection document you write down about 100 words on your experience using robustness diagrams.
 
 ### Subtask C ­­ Use Case Realization
 To specify more in detail what a use case is supposed to do, i.e. to realize it, it is common to use sequence diagrams. In Assignment 1 you implemented the use case “List Books” and in this sub task you are to show a use case realization of that in the form of a sequence diagram, i.e. reverse engineer the code in the backend to a sequence diagram.
