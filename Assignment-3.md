@@ -63,12 +63,16 @@ class MathHelper {
 class MathHelperTests { 
 ...
    void shouldReturnTrueIfEven() {
-       //create an instance of the test object the System Under Test (sut)
-       MathHelper sut = new MathHelper();
+       //setup and test-input-output definitions
+       MathHelper sut = new MathHelper(); //System Under Test (sut), often the class we are testing
        int input = 4; //the test input data an even number
-       bool expected = true; //the expected return value
-       bool actual = sut.isEven(input);
-       AssertEquals(expected, actual); //note could use AssertTrue
+       bool expected = true; //the expected return value for a succeeding test
+
+       //running the code to be tested
+       bool actual = sut.isEven(input); 
+
+       //compare the result with the expected and report (done by framework)
+       AssertEquals(expected, actual); //note could use AssertTrue for more compact code
    }
 }
 ```
