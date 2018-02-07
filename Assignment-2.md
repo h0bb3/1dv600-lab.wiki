@@ -22,7 +22,7 @@ The UML way of documenting requirements is through use cases and in this first t
 ![Use Case Starting Point](http://yuml.me/15e4c06a.png)
 
 
-- Specify one of your use cases in detail (i.e. in text form). When documenting a use case in detail, it is customary to specify initiation (trigger), pre and post conditions, the primary flow (main scenario) as well as some additional ones (secondary scenarios). Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/).
+- Specify one of your use cases in detail (i.e. in text form). Document the use case in detail, specify pre and post conditions, the primary flow with trigger (main scenario) as well as some additional ones (secondary scenarios). Here are some [examples of use cases](https://coursepress.lnu.se/kurs/objektorienterad-analys-och-design-med-uml/workshops-2/workshop-1-domain-modeling/problem-description/). In general requirements should focus on "What" not "How". Scenarios are like a conversation, the actor says something, the system replies...
 - Describe the flows (scenarios) of the use case in an activity diagram. 
 - For a chance on a higher grade do the same a second use case: Write the use case text/steps and create an activity diagram corresponding to these steps.
 
