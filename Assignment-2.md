@@ -47,8 +47,11 @@ Take the design you created in task 2 and implement it in the system. In additio
 
 ## Include in the submission
 All text/diagrams must be handed in PDF format, preferably as one document. The following should be included in the submission that you hand in via Moodle:
-* Suitable diagrams; use case, activity, (robustness), sequence
-* Design with diagram and description
+* List of Use Cases and Use Case Diagram.
+* Detailed Use Case Text(s) and corresponding Activity Diagram
+* (Robustness Diagram)
+* Reverse Engineered Sequence Diagram
+* Design documented with Sequence Diagram
 * Implementation (/src​for Java and /app​for Node.js)
 * Report with all personal reflections
-* Time log
+* Time log.
