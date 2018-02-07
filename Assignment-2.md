@@ -32,7 +32,7 @@ A non­standardised, but yet highly valuable diagram, in UML is the robustness d
 robustness diagrams for the use cases you identified in subtask A. In your reflection document you write down about 100 words on your experience using robustness diagrams.
 
 ### Subtask C ­­ Use Case Realization
-To specify more in detail what a use case is supposed to do, i.e. to realize it, it is common to use sequence diagrams. In Assignment 1 you implemented the use case “List Books” and in this sub task you are to show a use case realization of that in the form of a sequence diagram, i.e. reverse engineer the code to a sequence diagram.
+To specify more in detail what a use case is supposed to do, i.e. to realize it, it is common to use sequence diagrams. In Assignment 1 you implemented the use case “List Books” and in this sub task you are to show a use case realization of that in the form of a sequence diagram, i.e. reverse engineer the code in the backend to a sequence diagram.
 
 - For a chance on a higher grade do the same for the use case “Delete Book”.
 
