@@ -2,31 +2,85 @@ NOTE: Going to be changed in 2018...
 
 # Testing
 
-The focus of this assignment is to perform tests on the system in order to make sure the system is as reliable as possible and also doing the right thing. To do this properly it is important to find out what to test and also who’s responsibility it is to actually correct a problem that occurs.
+The focus of this assignment is to perform tests on the system you are building. 
 
 Do not forget to work with your time log, make estimations, track actual time, learn.
 
 Remember that all assignments are individual!
 
 ## Task 1 ­­ Test Plan
-To get an overall structure to test, the first task is to create a test plan. Use the discussion in the lectures for a structure and additionally get some inspiration from http://epf.eclipse.org/wikis/openup/ ­­ you will not find a template as such there, but lots of information on what you need to include. You can also use other sources for inspiration and
-search for templates, as long as they seem to be valid. Make use of your requirements from the previous assignment and possibly additional material from Assignment 2. Don’t forget that the quality requirements will require a special
-treatment. Identify objectives, objects and create a work breakdown structure using test management processes, dynamic test processes, and possibly static processes for objects and objectives. Specify suitable techniques for testing in the processes you have identified. Write down your reflections on creating a test plan with about 100 words.
+To get an overall structure to test, the first task is to create a test plan. Make use of your requirements from the previous assignment and possibly additional material from Assignment 2. Don’t forget that the quality requirements will require a special
+treatment. 
 
-## Task 2 ­­ Test Cases
-Take the two use cases that you identified in assignment 2 and create test cases for them. Describe what it is you are going to test, how you are going to do it and what outcome you expect from different tests. In addition, write down your reflections with about 100 words.
+Your test plan should include:
 
-## Task 3 ­­ Unit tests
-Create the unit tests necessary to perform the test cases that you have developed in task 2. You will find some examples of how this is done in the file PingTest in the system. All tests will be executed when you perform a vagrant reload​and if a test fails, the building will stop. Also, write down your reflections on unit tests with about 100 words.
+Information about the test effort in this iteration of your system, note that some of this is specified in this assignment so read the entire assignment before planning.
 
-## Task 4 ­­ API tests
-Perform additional test on the API for the system by creating tests for all the resources that are available in the API specification. You will find some examples of how this is done in the file PingResourceTest​. All tests will be executed when you perform a vagrant reload​and if a test fails, the building will stop. Lastly, write down your reflections on testing APIs with about 100 words.
+* What are the objectives of the testing in this iteration?
+* What to test? Include a short rationale why you choose to test these objects and not others. (Look in Task 2, 3, 4 for this...)
+* How this testing is going to be done, what should be dynamically or statically tested, what testing techniques are going to be used.
+* Make a time plan for this including time-estimations and measure and fill in actual time taken when you execute your plan.
+
+An approved test-plan must include all of the items above.
+
+***
+
+## Task 2, ­­ Manual Test Cases using the client application
+Take the two use cases that you identified in assignment 2 and create manual test cases that are using the client for them. Describe what it is you are going to test, how you are going to do it and what outcome you expect from different tests. The test case should include.
+
+* Name and id of the test-case
+* Reference to what requirement (use-case) that is tested
+* Short description of what is tested and why.
+* Preconditions that need to be fulfilled before this test is can be started (can be other test-cases or things like "Server must be started")
+* Test-steps including test-data. This is an exact description of what the tester is supposed to do. "Click 'Send' button", "Write 'Daniel' in Name box" etc.
+* A description of the expected result that should happen if the system works as specified.
+* Checkboxes if the test did succeed or fail. 
+* A space for comments by the tester
+
+To be approved you must submit TWO test-cases that include all the above. For higher grade add several manual test-cases for each use-case. These should test different paths(scenarios) through the use-case and have different test-data. For higher grade also include a test-matrix that clearly shows what test-cases are covering what requirement. Focus on test-coverage, clarity, and test-traceability.
+
+Include your test-cases in the test-plan document under its own heading.
+
+***
+
+## Task 3, ­­ Unit tests
+Decide on one method(function) in your system with preferably simple input and output. Create two automated unit-tests for this method each in its own test method. The tests should be orthogonal (test different things). Also write one automated unit test of a method that is not yet complete, (perhaps the method only returns false). The test should use the incomplete but compiling method and "detect" that the code does not work (ie. this test should fail). 
+There is a lot of information on how to write unit-tests. For code example look at the PingTest.
+
+I prefer the following format for your tests (pseudo code):
+
+//system code (in some system file)
+class MathHelper {
+...
+   bool isEven(int number) {
+      ...
+   }
+}
+
+//test code (in a test file)
+void shouldReturnTrueIfEven() {
+    //create an instance of the test object the System Under Test (sut)
+    MathHelper sut = new MathHelper();
+    int input = 4; //the test input data an even number
+    bool expected = true; //the expected return value
+    bool actual = sut.isEven(input);
+    AssertEquals(expected, actual); //note could use AssertTrue
+}
+
+Note: All tests will be executed when you perform a vagrant reload and if a test fails, the build will stop, therefore take a look at the SSH video posted on course web. 
+
+To be approved you need two succeeding automated unit tests. that are testing something in your system and that the test makes sense (try breaking the system, your test should detect this). To be approved you also need one failing automated unit test that is testing the unfinished method you added for this exercise. You should take a screenshot of the test-result and include that in your report.
+
+Include your automated unit-test-cases in the test-plan document under its own heading. Make the code readable (perhaps best with screenshots from your editor).
+For a higher grade, you need to submit more unit tests covering your system. These tests should make sense.
+
+## Task 4 ­­ Automated API tests
+Perform additional test on the API for the system by creating tests for all the resources that are available in the API specification. You will find some examples of how this is done in the file PingResourceTest. All tests will be executed when you perform a vagrant reload and if a test fails, the building will stop. Lastly, write down your reflections on testing APIs with about 100 words.
 
 ## Include in the submission
-All text/diagrams must be handed in PDF format. The following should be included in the submission that you hand in via Moodle:
+All text/diagrams must be handed in a single PDF file. The following should be included in the submission that you hand in via Moodle:
 * Test plan
-* Test cases
-* Implementation (/src​ for Java and /app​for Node.js)
-* Test Code Implementation
+* Manual Test cases
+* Automated unit tests code screenshots, test result screenshots.
 * Report with all personal reflections
 * Time log
