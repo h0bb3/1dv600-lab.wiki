@@ -1,4 +1,4 @@
-NOTE: Going to be changed in 2018...
+Large chunk of text ahead, read early and carefully, ask questions in Slack!
 
 # Testing
 
