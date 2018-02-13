@@ -52,6 +52,8 @@ All text/diagrams must be handed in PDF format, preferably as one document. The 
 * (Robustness Diagram)
 * Reverse Engineered Sequence Diagram
 * Design documented with Sequence Diagram
-* Implementation (/src​for Java and /app​for Node.js)
+* Implementation (/src​ for Java and /app​ for Node.js)
 * Report with all personal reflections
 * Time log.
+* Vision - from Assignment 1
+* Implementation files from Assignment 1, only the files you made/changed (i.e. book.java|js and getBooksResource.java|js)
