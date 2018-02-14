@@ -16,7 +16,7 @@ To create diagrams you can for example use [yuml.me](https://yuml.me) (activity,
 ### Subtask A ­­ Identifying Use Cases
 The UML way of documenting requirements is through use cases and in this first task you are to identify and document the use cases used in the system.
 
-- Find and list all the Use Cases in the application.
+- Find and list (in text) all the Use Cases in the application, use the vision you created in Assignment 1 to find actors and use cases.
 - Create a Use Case diagram. You previously have already worked with the "List Books" use case. The following image shows this as a use case diagram and can be a starting point for your own diagram.
 
 ![Use Case Starting Point](http://yuml.me/15e4c06a.png)
@@ -43,7 +43,7 @@ In this task you are to design the logic to list the books based on the XML form
 Notice that this is a design task and therefore a UML sequence diagram is to be used to describe your solution (i.e. not code). You need to identify objects used in this and what messages they are sending, and when. As with the previous tasks, we also like you to write down your reflections in about 100 words.
 
 ## Task 3 ­­ Implementation
-Take the design you created in task 2 and implement it in the system. In addition to that, also implement “Delete Book” without first designing it. Describe your reflections on the two approaches in about 100 words.
+Take the design you created in task 2 and implement it in the system. In addition to that, also implement “Delete Book” without first designing it. Describe your reflections on the two approaches in about 100 words. Note that you should not update the design you created in Task 2 after the implementation. It is likely that you could not create a perfect design (is there even such a thing). Reflect on what you missed/abstracted in the design and if this was a confusing mistake or an acceptable abstraction, etc. 
 
 ## Include in the submission
 All text/diagrams must be handed in PDF format, preferably as one document. The following should be included in the submission that you hand in via Moodle:
