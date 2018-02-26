@@ -97,7 +97,7 @@ You should include screenshots of the test-code and the test results.
 ## Include in the submission
 All text/diagrams must be handed in a single PDF file. The following should be included in the submission that you hand in via Moodle:
 * Test plan
-* Manual Test cases
+* Manual Test cases with test result (they may fail)
 * Automated unit tests code screenshots, test result screenshots.
 * Automated API unit tests code screenshots, test result screenshots.
 * A short reflection (100 words)
