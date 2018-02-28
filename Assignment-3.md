@@ -88,7 +88,7 @@ For a higher grade, you need to submit more unit tests covering your system. The
 ## Task 4 ­­ Automated API tests
 Perform an additional test on the system-API by creating tests for one of the resources that are available in the API specification. You should use the unit test framework as you used in the previous task to implement this. You will find some examples of how this is done in the file PingResourceTest. 
 
-To be approved you need to write at least two automated unit tests that test one of the resources you have previously written. These should succeed and make sense. For higher grade write more tests so that it gives a complete picture of what part of your API is implemented and not. Note that it is ok to have some parts of the system that are not yet working. 
+To be approved you need to write at least two automated API tests that test one of the resources you have previously written. These should succeed and make sense. For higher grade write more tests so that it gives a complete picture of what part of your API is implemented and not. Note that it is ok to have some parts of the system that are not yet working. 
 
 You should include screenshots of the test-code and the test results.
 
