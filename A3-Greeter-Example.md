@@ -53,10 +53,9 @@ We also write automated unit tests for all methods in the class ConsoleView
 ## Time plan
 
 | Task          | Estimated | Actual  |
-| ------------- |:-------------:| -----:|
-| Manual TC     | 1h            | 2h    |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ------------- |:---------:| -----:|
+| Manual TC     | 1h        | 2h    |
+| Unit tests    | 1h        |   0.5h |
 
 
 
