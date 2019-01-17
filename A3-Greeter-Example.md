@@ -42,7 +42,7 @@ Postcondition: A user has been greeted
 
 ### TC1.1 Store name successful
 Use case: UC1 Store a Name
-Scenario: 1.->2.->3.->4.
+Scenario: 
 ![Scenario](http://yuml.me/567ad1fe.png)
 
 The main scenario of UC1 is tested where a user stores their name successfully. 
@@ -51,7 +51,8 @@ Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if 
 
 #### Test steps
 * Start the app
-* Enter the name "Johnny" when prompted and press enter
+* System shows "Fill in a username:"
+* Enter the name "Johnny" and press enter
 
 ### Expected 
 * The system should show the text "Name Johnny Stored" 
@@ -59,7 +60,7 @@ Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if 
 
 ### TC1.2 Store empty name force reprompt
 Use case: UC1 Store a Name
-Scenario: 1.->2->3.a.1.->2
+Scenario: 
 ![Scenario](http://yuml.me/e3c33b8d.png)
 
 The alternate scenario where the user enters an empty username and is forced to enter a new username. 
@@ -73,5 +74,5 @@ Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if 
 
 ### Expected 
 * The system should show the text "A username must have at least one character, try again" 
-* System shows "Fill in a username:"
+* System shows "Fill in a username:" and waits for input
 
