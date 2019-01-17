@@ -11,9 +11,9 @@ Precondition: none.
 Postcondition: a __name__ is stored
 
 #### Main scenario
-1. Starts when a user wants store their name into Greeter application
+1. Starts when a user wants to store their name into Greeter application
 2. The system asks for a name
-3. The __User__ provides name
+3. The __User__ provides the name
 4. The system stores the __name__ and presents that it has been stored
 
 #### Alternate scenarios
@@ -21,7 +21,7 @@ Postcondition: a __name__ is stored
  * 3.a.1 The system shows an error message
  * 3.a.2 Goto Step 2. in Main Scenario
 
-![UC1](http://yuml.me/9fa3bc67.png)
+![UC1](http://yuml.me/3bda7d6a.png)
 
 ### UC2 Be Greeted
 Precondition: none.
@@ -40,12 +40,12 @@ Postcondition: A user has been greeted
 
 ## Test-Cases
 
-### TC1. Store name successful
+### TC1.1 Store name successful
 Use case: UC1 Store a Name
-Scenario: 1.->2->3->4
+Scenario: 1.->2.->3.->4.
 ![Scenario](http://yuml.me/567ad1fe.png)
 
-Main scenario of UC1 is tested where a user stores their name successfully. 
+The main scenario of UC1 is tested where a user stores their name successfully. 
 
 Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if its there.
 
@@ -56,4 +56,22 @@ Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if 
 ### Expected 
 * The system should show the text "Name Johnny Stored" 
 * Also output from UC2.
+
+### TC1.2 Store empty name force reprompt
+Use case: UC1 Store a Name
+Scenario: 1.->2->3.a.1.->2
+![Scenario](http://yuml.me/e3c33b8d.png)
+
+The alternate scenario where the user enters an empty username and is forced to enter a new username. 
+
+Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if its there.
+
+#### Test steps
+* Start the app
+* System shows "Fill in a username:"
+* press enter without entering a name
+
+### Expected 
+* The system should show the text "A username must have at least one character, try again" 
+* System shows "Fill in a username:"
 
