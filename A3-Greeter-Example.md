@@ -11,10 +11,10 @@ Precondition: none.
 Postcondition: a __name__ is stored
 
 #### Main scenario
-* 1. Starts when a user wants store their name into Greeter application
-* 2. The system asks for a name
-* 3. The __User__ provides name
-* 4. The system stores the __name__ and presents that it has been stored
+1. Starts when a user wants store their name into Greeter application
+2. The system asks for a name
+3. The __User__ provides name
+4. The system stores the __name__ and presents that it has been stored
 
 #### Alternate scenarios
 * 3.a The user provides an empty name
@@ -54,6 +54,6 @@ Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if 
 * Enter the name "Johnny" when prompted and press enter
 
 ### Expected 
-* The system should show "Name Johnny Stored" 
+* The system should show the text "Name Johnny Stored" 
 * Also output from UC2.
 
