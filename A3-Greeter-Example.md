@@ -65,7 +65,7 @@ Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if 
 Use case: UC1 Store a Name
 Scenario:
 
-![Scenario]http://yuml.me/ad6e0e55.png)
+![Scenario](http://yuml.me/ad6e0e55.png)
 
 The alternate scenario where the user enters an empty username and is forced to enter a new username. 
 
