@@ -23,7 +23,6 @@ Postcondition: a __name__ is stored
 
 ![UC1](http://yuml.me/9fa3bc67.png)
 
-
 ### UC2 Be Greeted
 Precondition: none.
 Postcondition: A user has been greeted
@@ -37,9 +36,7 @@ Postcondition: A user has been greeted
  * 2.a.1 Goto "UC1 Store a Name"
  * 2.a.2 Goto Step 2. in Main scenario
 
-
 ![UC1](http://yuml.me/8269c551.png)
-
 
 ## Test-Cases
 
@@ -50,6 +47,13 @@ Scenario: 1.->2->3->4
 
 Main scenario of UC1 is tested where a user stores their name successfully. 
 
-Precondition: Remove the name.txt file in ./Greeter/data
+Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if its there.
 
 #### Test steps
+* Start the app
+* Enter the name "Johnny" when prompted and press enter
+
+### Expected 
+* The system should show "Name Johnny Stored" 
+* Also output from UC2.
+
