@@ -40,6 +40,26 @@ Postcondition: A user has been greeted
 
 ![UC1](http://yuml.me/df63b63e.png)
 
+
+# Test Plan
+
+## Objective
+The objective is to test the code that was implemented the last iteration.
+
+## What to test and how.
+We intend to test UC1 by writing and running dynamic manual test-cases. We wait with testing UC2 until code for UC2 has been implemented.
+We also write automated unit tests for all methods in the class ConsoleView
+
+## Time plan
+
+| Task          | Estimated | Actual  |
+| ------------- |:-------------:| -----:|
+| Manual TC     | 1h            | 2h    |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
+
 ## Test-Cases
 
 ### TC1.1 Store name successful
